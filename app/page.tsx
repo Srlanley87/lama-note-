@@ -25,7 +25,7 @@ const COLORS: Record<string, string> = {
 
 function EyeLogo() {
   return (
-    <svg viewBox="0 0 48 48" className="w-10 h-10 flex-shrink-0" aria-hidden>
+    <svg viewBox="0 0 48 48" className="w-10 h-10 flex-shrink-0" aria-hidden="true">
       <ellipse cx="24" cy="24" rx="21" ry="13"
         fill="none" stroke="rgba(139,92,246,0.35)" strokeWidth="1" />
       <path d="M3 24 Q24 7 45 24 Q24 41 3 24Z"
@@ -228,7 +228,7 @@ export default function Home() {
                 Cursed Notes
               </h1>
               <p className="text-xs" style={{ color: 'var(--text-dim)' }}>
-                呪いのノート &nbsp;·&nbsp; Where sorcerers keep their secrets
+                呪いのノート <span className="mx-1">·</span> Where sorcerers keep their secrets
               </p>
             </div>
           </div>
